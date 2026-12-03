@@ -1,6 +1,6 @@
 %define module 	XMLNews-Meta
 %define version 0.01
-%define release 13
+%define release 14
 
 Summary:	%{module} perl module
 Name: 		perl-%{module}
@@ -8,7 +8,7 @@ Version: 	%{version}
 Release: 	%{release}
 License:	GPL
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/XMLNews-Meta
 Source0:	%{module}-%{version}.tar.bz2
 BuildRequires:	make
 BuildRequires:	perl-devel 
